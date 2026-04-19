@@ -1,0 +1,29 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #3b71dd;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.clock-container {
+    text-align: center;
+    background: #799cdd;
+    padding: 30px 50px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+#time { 
+    font-size: 3rem; 
+    font-weight: bold; 
+}
+
+#date { 
+    font-size: 1.2rem; 
+    color: #221f1f; 
+    margin-top: 10px; 
+}
